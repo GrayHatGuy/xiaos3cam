@@ -1,7 +1,7 @@
 # xiaos3cam
 
 Wi-Fi camera firmware for the Seeed XIAO ESP32S3 Sense. It supplies pictures to
-[BambuHelper_tdongleS3](https://github.com/GrayHatGuy/BambuHelper_tdongleS3) and to any
+BambuHelper displays and to any
 browser or device on the LAN. Based on Espressif's CameraWebServer example (Apache-2.0).
 
 **Firmware:** [releases](https://github.com/GrayHatGuy/xiaos3cam/releases) · **Release notes:** [v0.01](RELEASE_NOTES_v0.01.md)

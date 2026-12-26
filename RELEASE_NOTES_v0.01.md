@@ -1,6 +1,6 @@
 # xiaos3cam v0.01
 
-First release. Wi-Fi camera firmware for the **Seeed XIAO ESP32S3 Sense**, made as the print camera for [BambuHelper_tdongleS3](https://github.com/GrayHatGuy/BambuHelper_tdongleS3) and usable from any browser on the LAN.
+First release. Wi-Fi camera firmware for the **Seeed XIAO ESP32S3 Sense**, made as the print camera for BambuHelper displays and usable from any browser on the LAN.
 
 ## Features
 
